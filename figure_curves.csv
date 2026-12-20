@@ -1,0 +1,4 @@
+curve,published_line_Bmax,published_line_Kd,line_points_used,line_points_read,table_s1_fit_Bmax,table_s1_fit_Kd,difference_at_250_nM_RFU
+Bipesco2 BioRep 1,110.93,67.58,84,84,115.05,70.35,-2.46
+Bipesco2 BioRep 2,109.75,47.87,81,82,106.71,45.75,1.91
+Bipesco2 BioRep 3,108.79,46.86,84,84,108.96,47.05,-0.09

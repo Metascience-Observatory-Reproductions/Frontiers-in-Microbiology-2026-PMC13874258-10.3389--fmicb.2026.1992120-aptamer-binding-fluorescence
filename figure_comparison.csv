@@ -1,0 +1,13 @@
+panel,group,concentrations,file_values,reproduced_cells,with_marker_of_group_colour,control_shifted_5_RFU,tolerance
+Figure 3,Bipesco2 SPECIFIC BioRep 1,all concentrations,33,33,24,7,14 px = 0.85 RFU / 1.33 nM
+Figure 3,Bipesco2 SPECIFIC BioRep 2,all concentrations,33,33,19,3,14 px = 0.85 RFU / 1.33 nM
+Figure 3,Bipesco2 SPECIFIC BioRep 3,all concentrations,33,0,29,12,14 px = 0.85 RFU / 1.33 nM
+Figure 3,Bip_S ASPECIFIC BioRep 1,all concentrations,33,0,17,29,14 px = 0.85 RFU / 1.33 nM
+Figure 3,Bip_S ASPECIFIC BioRep 2,all concentrations,33,33,26,15,14 px = 0.85 RFU / 1.33 nM
+Figure 3,Bip_S ASPECIFIC BioRep 3,all concentrations,33,33,33,11,14 px = 0.85 RFU / 1.33 nM
+Figure 3,Bipesco2 SPECIFIC BioRep 1,20-250 nM,21,21,19,5,14 px = 0.85 RFU / 1.33 nM
+Figure 3,Bipesco2 SPECIFIC BioRep 2,20-250 nM,21,21,14,2,14 px = 0.85 RFU / 1.33 nM
+Figure 3,Bipesco2 SPECIFIC BioRep 3,20-250 nM,21,0,21,9,14 px = 0.85 RFU / 1.33 nM
+Figure 3,Bip_S ASPECIFIC BioRep 1,20-250 nM,21,0,9,20,14 px = 0.85 RFU / 1.33 nM
+Figure 3,Bip_S ASPECIFIC BioRep 2,20-250 nM,21,21,17,9,14 px = 0.85 RFU / 1.33 nM
+Figure 3,Bip_S ASPECIFIC BioRep 3,20-250 nM,21,21,21,5,14 px = 0.85 RFU / 1.33 nM
