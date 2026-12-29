@@ -294,6 +294,7 @@ cover the rest of the reproduction.
 | `checks.py` | fits, summaries and precision checks that need no generator |
 | `search_unmatched.py` | curve-free search of every column group for NumPy normal noise |
 | `make_overlays.py` | draws the sheet on Figure 3; writes `overlays/figure_3_overlay.png`, `figure_comparison.csv`, `figure_curves.csv` |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_comparison.csv`, `figure_curves.csv` | Figure 3 marker counts and fitted-line parameters |
 | `screen/` | CSVs given to `rngdetect screen` and its output |
 | `requirements.txt` | Python packages |
@@ -306,7 +307,7 @@ pip install -r requirements.txt
 python replay.py
 python checks.py
 python search_unmatched.py
-python make_overlays.py   # needs the article PDF in sources/
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 
